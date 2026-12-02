@@ -221,6 +221,6 @@ def normalized(text: str) -> str:
     return " ".join(text.lower().split())
 
 
-# Do samodzielnego napisania 
+# Do samodzielnego napisania
 def run_experiment(backend: LLMBackend) -> None:
     pass
